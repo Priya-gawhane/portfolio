@@ -1,6 +1,6 @@
 export default function Experience() {
   return (
-    <section className="py-20 px-10 max-w-4xl mx-auto">
+    <section id="experience" className="py-20 px-10 max-w-4xl mx-auto">
       <h2 className="text-3xl font-bold mb-6">Experience</h2>
 
       <div className="bg-gray-900 p-6 rounded-2xl mb-6">

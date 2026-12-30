@@ -15,7 +15,7 @@ export default function Skills() {
   ];
 
   return (
-    <section className="py-20 px-10 max-w-4xl mx-auto">
+    <section id="skills" className="py-20 px-10 max-w-4xl mx-auto">
       <h2 className="text-3xl font-bold mb-4">Skills</h2>
 
       {/* Short Description */}
