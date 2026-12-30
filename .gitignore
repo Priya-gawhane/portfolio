@@ -1,0 +1,115 @@
+# Dependencies
+**/node_modules/
+**/.pnp/
+**/.pnp.*
+
+# Package-manager caches and files
+**/.npm/
+**/.yarn/cache/
+**/.yarn/unplugged/
+**/.pnpm-store/
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+# Next.js
+**/.next/
+**/out/
+**/.vercel/
+**/.turbo/
+
+# JavaScript/TypeScript builds
+**/dist/
+**/build/
+**/coverage/
+**/*.tsbuildinfo
+**/next-env.d.ts
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# Python cache and bytecode
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.pyright/
+**/.pyre/
+**/.ipynb_checkpoints/
+
+# Python virtual environments
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+
+# Python packaging
+**/*.egg-info/
+**/.eggs/
+
+# Python test and coverage output
+**/.coverage
+**/.coverage.*
+**/coverage.xml
+**/htmlcov/
+**/.tox/
+**/.nox/
+**/.hypothesis/
+
+# Databases and runtime data
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/*.sqlite
+**/*.sqlite3
+**/uploaded_cv.pdf
+
+# Uploads and temporary files
+**/uploads/
+**/temp/
+**/tmp/
+**/*.tmp
+**/*.bak
+**/*.orig
+**/*.swp
+**/*.swo
+
+# Logs
+**/*.log
+**/logs/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.code-workspace
+.history/
+
+# Operating systems
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archives and common local artifacts
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z

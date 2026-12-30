@@ -1,0 +1,41 @@
+
+# FastAPI Framework
+fastapi
+uvicorn[standard]
+httpx
+python-multipart
+pypdf
+httpx
+python-multipart
+pypdf
+
+# Database ORM
+sqlalchemy
+
+# Database Drivers (choose based on your database)
+pymysql
+# psycopg2-binary  # PostgreSQL
+
+# Data Validation
+pydantic
+pydantic-settings
+
+# Environment Variables
+python-dotenv
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Password Hashing
+bcrypt
+
+# File Upload
+python-multipart
+
+# HTTP Requests
+requests
+
+# Development
+pytest
+httpx
